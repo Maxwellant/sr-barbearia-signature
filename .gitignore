@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.openai/
+.wrangler/
+.env*
+.dev.vars*
+*.sqlite*
+*.db
+*.log
+*.pem

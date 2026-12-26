@@ -1,0 +1,3 @@
+endpoint='/admin/api'
+app.innerHTML='<main style="max-width:480px">'+logo+'<h1>Equipe <em>SR.</em></h1><form id="login" class="panel"><label>Perfil ou e-mail<input required name="role" autocomplete="username" maxlength="120"></label><label>Senha<input name="password" type="password" required maxlength="128" autocomplete="current-password"></label><button class="primary">Entrar ↗</button><p role="alert" id="error"></p></form></main>'
+$('login').onsubmit=safe(async ev=>{let f=ev.target;try{await api('login',{role:f.role.value,password:f.password.value});location.replace('/admin')}catch(x){$('error').textContent=x.message}})

@@ -1,0 +1,8 @@
+{
+ "name":"sr-barbearia-maxwell",
+ "main":"dist/server/index.js",
+ "compatibility_date":"2026-05-01",
+ "workers_dev":true,
+ "preview_urls":false,
+ "d1_databases":[{"binding":"DB","database_name":"sr-barbearia-agenda","database_id":"b04e38fe-930e-4738-9903-56a4ea5cff5e"}]
+}
